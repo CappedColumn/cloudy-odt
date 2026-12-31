@@ -664,7 +664,7 @@ contains
 
         do concurrent (k = 1:N)
             lTv(k) = virtual_temp(lT(k), lWV(k))
-            lTv_nd(k) = (Tvref - lTv(k)) / Tdiff
+            lTv_nd(k) = (Tvref - lTv(k)) / Tvdiff
         end do
 
     end subroutine update_dim_scalars

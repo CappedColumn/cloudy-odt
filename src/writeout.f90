@@ -692,6 +692,7 @@ contains
         end if
 
         if (do_radiation) then
+            count_dim = (/ z_len, time_len /)
             call nc_verify( nf90_put_var(lncid, varid_rad_F_net, &
                             buffer_rad_F_net(:, 1:buffer_count), &
                             start=start_dim, count=count_dim) )

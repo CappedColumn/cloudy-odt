@@ -299,7 +299,11 @@ contains
 
         if (status /= nf90_noerr) then
             write(error_unit,'(a)') 'Error in netCDF procedure...'
-            write(error_unit,'((a), (a), (i4))') error_msg, ' :: ', status
+            if (present(error_msg)) then
+                write(error_unit,'((a), (a), (i4))') error_msg, ' :: ', status
+            else
+                write(error_unit,'((a), (i4))') 'status :: ', status
+            end if
             write(error_unit,'(a)') trim(nf90_strerror(status))
             call exit(1)
         end if

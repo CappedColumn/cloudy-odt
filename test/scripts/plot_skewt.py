@@ -167,7 +167,7 @@ def main():
     pad = 5.0
     skew.ax.set_xlim(x_lo, x_hi + pad)
 
-        skew.ax.legend(loc='upper left', fontsize=8)
+    skew.ax.legend(loc='upper left', fontsize=8)
     skew.ax.set_title('CODT Parcel Entrainment Comparison')
 
     plt.savefig(outpath, dpi=150, bbox_inches='tight')
